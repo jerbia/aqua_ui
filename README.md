@@ -150,3 +150,5 @@ The UI is built with modern CSS custom properties and can be easily customized:
 ** End of Disclaimer **
 
 *This modern UI demonstrates how traditional security tools can be enhanced with contemporary design principles while maintaining all functionality and adding new user experience improvements.* 
+
+Author: Amir
